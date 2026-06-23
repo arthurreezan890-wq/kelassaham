@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas Belajar Fundamental &amp; Teknikal Saham</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0899cf',
+                        'primary-dark': '#09afed',
+                        dark: '#111827',
+                        'dark-lighter': '#1f2937'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 text-white font-sans antialiased selection:bg-primary selection:text-white flex justify-center">
+
+    <!-- Funnel Main Wrapper -->
+    <main class="w-full max-w-[600px] bg-dark min-h-screen relative overflow-hidden shadow-[0_0_40px_rgba(0,0,0,0.5)] border-x border-gray-800">
+
+        <!-- Header / Logo Area (No Nav) -->
+        <div class="px-6 py-4 border-b border-gray-800 text-center">
+            <h1 class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400">
+                SahamMastery.
+            </h1>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="relative pt-12 pb-10 px-6 text-center">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[400px] h-[400px] bg-primary/20 rounded-full blur-[100px] -z-10"></div>
+
+            <div class="inline-block mb-4 px-4 py-1.5 rounded-full border border-primary/30 bg-primary/10 text-primary-dark font-bold text-xs uppercase tracking-wider backdrop-blur-sm">
+                🔥 Kelas Eksklusif
+            </div>
+            <h2 class="text-3xl md:text-4xl font-black leading-tight mb-4 uppercase">
+                BERHENTI <span class="text-red-500">RUGI</span> DI SAHAM KARENA FOMO!
+            </h2>
+            <p class="text-gray-300 mb-8 text-base md:text-lg leading-relaxed px-2">
+                Saatnya belajar analisis fundamental dan teknikal dari praktisi pasar modal. Mulai cetak profit konsisten sekarang juga.
+            </p>
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=800" alt="Trading Chart" class="w-full h-48 object-cover rounded-2xl mb-8 shadow-lg border border-gray-700">
+
+            <a href="#pricing" class="block w-full bg-gradient-to-r from-primary to-blue-600 text-white px-6 py-4 rounded-xl font-bold text-lg hover:shadow-[0_0_20px_rgba(8,153,207,0.6)] transition-all animate-pulse-glow">
+                SAYA MAU BELAJAR SEKARANG
+            </a>
+        </section>
+
+        <!-- Pain Points -->
+        <section class="py-10 px-6 bg-dark-lighter/50 border-y border-gray-800">
+            <h3 class="text-2xl font-bold text-center mb-6">Pernah Mengalami Hal Ini?</h3>
+            <div class="space-y-4">
+                <div class="flex items-start gap-3 bg-red-500/10 border border-red-500/30 p-4 rounded-xl">
+                    <i class="fas fa-times-circle text-red-500 text-xl mt-1"></i>
+                    <p class="text-gray-300">Beli saham pas lagi hijau, besoknya langsung nyungsep (nyangkut pucuk).</p>
+                </div>
+                <div class="flex items-start gap-3 bg-red-500/10 border border-red-500/30 p-4 rounded-xl">
+                    <i class="fas fa-times-circle text-red-500 text-xl mt-1"></i>
+                    <p class="text-gray-300">Cutloss terus-terusan karena gak tau arah tren grafik.</p>
+                </div>
+                <div class="flex items-start gap-3 bg-red-500/10 border border-red-500/30 p-4 rounded-xl">
+                    <i class="fas fa-times-circle text-red-500 text-xl mt-1"></i>
+                    <p class="text-gray-300">Ikut grup pom-pom saham di Telegram tapi ujung-ujungnya rugi.</p>
+                </div>
+            </div>
+            <p class="text-center mt-6 text-yellow-400 font-bold">Jika jawaban Anda YA, Anda berada di tempat yang tepat!</p>
+        </section>
+
+        <!-- Modules (Curriculum) -->
+        <section class="py-10 px-6">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl font-bold mb-2">Apa Saja yang Akan Anda Pelajari?</h3>
+                <p class="text-gray-400 text-sm">Materi super komprehensif tanpa bahasa dewa.</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-dark border border-primary/50 p-5 rounded-xl flex gap-4">
+                    <div class="bg-primary/20 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+                        <span class="text-primary font-black text-xl">1</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Pondasi Investor</h4>
+                        <p class="text-sm text-gray-400">Psikologi trading, manajemen risiko (Money Management), dan cara kerja pasar modal.</p>
+                    </div>
+                </div>
+
+                <div class="bg-dark border border-primary/50 p-5 rounded-xl flex gap-4">
+                    <div class="bg-primary/20 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+                        <span class="text-primary font-black text-xl">2</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Analisis Fundamental</h4>
+                        <p class="text-sm text-gray-400">Cara baca laporan keuangan 5 menit, valuasi PER &amp; PBV, cara mencari saham Undervalued.</p>
+                    </div>
+                </div>
+
+                <div class="bg-dark border border-primary/50 p-5 rounded-xl flex gap-4">
+                    <div class="bg-primary/20 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+                        <span class="text-primary font-black text-xl">3</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Analisis Teknikal</h4>
+                        <p class="text-sm text-gray-400">Candlestick pattern, Support Resistance, Trendlines, dan Indikator sakti (MACD, MA).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bonus -->
+        <section class="py-10 px-6 bg-gradient-to-b from-dark to-dark-lighter border-y border-gray-800">
+            <h3 class="text-2xl font-bold text-center mb-6 text-yellow-400">🎁 BONUS SPESIAL HARI INI</h3>
+            <div class="bg-white text-dark rounded-xl p-6 text-center shadow-[0_0_30px_rgba(255,255,255,0.1)]">
+                <i class="fas fa-users text-4xl text-primary mb-3"></i>
+                <h4 class="font-black text-xl mb-2">Grup VIP Telegram (Lifetime)</h4>
+                <p class="text-sm text-gray-600 mb-4">Akses tanya jawab langsung dengan mentor dan member lainnya. Bisa diskusi emiten setiap hari selama bursa buka!</p>
+                <div class="bg-green-100 text-green-700 font-bold py-2 rounded-lg text-sm border border-green-300">Senilai Rp 1.500.000 (GRATIS)</div>
+            </div>
+        </section>
+
+        <!-- Apa yang Kamu Dapatkan (Checkboxes) -->
+        <section class="py-10 px-6 bg-gradient-to-b from-[#4F46E5]/20 to-dark">
+            <h3 class="text-xl md:text-2xl font-black text-white leading-snug mb-8">
+                Apa yang akan kamu dapatkan setelah menguasai SahamMastery?
+            </h3>
+
+            <!-- Checkbox List -->
+            <div class="bg-indigo-900/40 border border-indigo-500/30 rounded-2xl p-6 shadow-lg mb-6 backdrop-blur-sm">
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-square text-green-400 text-xl mt-0.5 shadow-sm"></i>
+                        <p class="text-white text-sm md:text-base font-bold">Kuasai Analisa Fundamental &amp; Valuasi untuk hasil investasi maksimal</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-square text-green-400 text-xl mt-0.5 shadow-sm"></i>
+                        <p class="text-white text-sm md:text-base font-bold">Buat portofolio saham profesional tanpa tebak-tebakan harga</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-square text-green-400 text-xl mt-0.5 shadow-sm"></i>
+                        <p class="text-white text-sm md:text-base font-bold">Bisa screening saham sendiri &amp; buat trading plan cetak profit konsisten</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-square text-green-400 text-xl mt-0.5 shadow-sm"></i>
+                        <p class="text-white text-sm md:text-base font-bold">Generate pasif income &amp; dividen rutin dari emiten top di IHSG</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-square text-green-400 text-xl mt-0.5 shadow-sm"></i>
+                        <p class="text-white text-sm md:text-base font-bold">Otomasi screening &amp; hemat waktu analisa dari berjam-jam jadi 5 menit</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-square text-green-400 text-xl mt-0.5 shadow-sm"></i>
+                        <p class="text-white text-sm md:text-base font-bold">Bangun psikologi trading baja, bebas panik saat market crash</p>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Mini Highlight Box -->
+            <div class="bg-indigo-800/40 border border-indigo-500/50 rounded-2xl p-6 shadow-lg">
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="text-yellow-400 text-xl mt-0.5">💡</span>
+                        <p class="text-white text-sm md:text-base font-bold">Dari nol sampai mahir — step by step tanpa skip</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-yellow-400 text-xl mt-0.5">🏆</span>
+                        <p class="text-white text-sm md:text-base font-bold">10+ Modul Saham Premium — hemat waktu belajar bertahun-tahun</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-yellow-400 text-xl mt-0.5">📈</span>
+                        <p class="text-white text-sm md:text-base font-bold">Skill yang bisa melindungi kekayaan Anda dari inflasi</p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-yellow-400 text-xl mt-0.5">💰</span>
+                        <p class="text-white text-sm md:text-base font-bold">Investasi sekali, manfaat selamanya — skill yang tidak pernah usang</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Value Stack (Fire Icons) -->
+        <section class="py-10 px-6 bg-[#2B2D42]">
+            <h3 class="text-2xl md:text-3xl font-black text-white leading-tight mb-8">
+                Investasi Sekali, Manfaat Selamanya dengan <br><span class="text-[#818CF8]">SahamMastery.</span> 💎
+            </h3>
+
+            <div class="bg-[#1E1B4B] border border-indigo-500/30 rounded-2xl p-5 md:p-6 shadow-2xl mb-8">
+                <ul class="space-y-5">
+                    <li class="flex items-start gap-3">
+                        <span class="text-xl mt-0.5 drop-shadow-md">🔥</span>
+                        <p class="text-white text-sm md:text-base font-bold leading-snug">
+                            Modul lengkap Analisa Fundamental untuk pemula hingga expert <br><span class="text-gray-400 font-medium text-xs md:text-sm">(senilai Rp 450.000)</span> <span class="text-yellow-400 font-black text-xs md:text-sm ml-1">SUDAH TERMASUK</span>
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-xl mt-0.5 drop-shadow-md">🔥</span>
+                        <p class="text-white text-sm md:text-base font-bold leading-snug">
+                            Panduan Pola Candlestick dengan tutorial praktis langsung bisa <br><span class="text-gray-400 font-medium text-xs md:text-sm">(senilai Rp 800.000)</span> <span class="text-yellow-400 font-black text-xs md:text-sm ml-1">SUDAH TERMASUK</span>
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-xl mt-0.5 drop-shadow-md">🔥</span>
+                        <p class="text-white text-sm md:text-base font-bold leading-snug">
+                            Masterclass Manajemen Portofolio &amp; Psikologi Trading <br><span class="text-gray-400 font-medium text-xs md:text-sm">(senilai Rp 500.000)</span> <span class="text-yellow-400 font-black text-xs md:text-sm ml-1">SUDAH TERMASUK</span>
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-xl mt-0.5 drop-shadow-md">🔥</span>
+                        <p class="text-white text-sm md:text-base font-bold leading-snug">
+                            Akses ke Screener Saham Otomatis &amp; Template Jurnal <br><span class="text-gray-400 font-medium text-xs md:text-sm">(senilai Rp 400.000)</span> <span class="text-yellow-400 font-black text-xs md:text-sm ml-1">SUDAH TERMASUK</span>
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-xl mt-0.5 drop-shadow-md">🔥</span>
+                        <p class="text-white text-sm md:text-base font-bold leading-snug">
+                            Strategi Trading Swing &amp; Scalping siap pakai <br><span class="text-gray-400 font-medium text-xs md:text-sm">(senilai Rp 350.000)</span> <span class="text-yellow-400 font-black text-xs md:text-sm ml-1">SUDAH TERMASUK</span>
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-xl mt-0.5 drop-shadow-md">🔥</span>
+                        <p class="text-white text-sm md:text-base font-bold leading-snug">
+                            Akses komunitas VIP Telegram eksklusif untuk diskusi emiten <br><span class="text-gray-400 font-medium text-xs md:text-sm">(senilai Rp 300.000)</span> <span class="text-yellow-400 font-black text-xs md:text-sm ml-1">SUDAH TERMASUK</span>
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-xl mt-0.5 drop-shadow-md">🔥</span>
+                        <p class="text-white text-sm md:text-base font-bold leading-snug">
+                            Update materi terbaru seumur hidup tanpa biaya tambahan <br><span class="text-gray-400 font-medium text-xs md:text-sm">(senilai Rp 1.000.000)</span> <span class="text-yellow-400 font-black text-xs md:text-sm ml-1">SUDAH TERMASUK</span>
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
+            <a href="#pricing" class="flex items-center justify-center gap-2 w-full bg-[#EAB308] hover:bg-[#CA8A04] text-[#422006] font-black py-4 px-4 rounded-xl transition-all shadow-[0_0_20px_rgba(234,179,8,0.4)] text-base md:text-lg uppercase tracking-wider">
+                <i class="fas fa-arrow-right"></i> Saya Mau SahamMastery &amp; Bonus
+            </a>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-10 px-6">
+            <h3 class="text-2xl font-bold text-center mb-8">Testimoni Alumni</h3>
+            <div class="space-y-4">
+                <div class="bg-dark-lighter p-5 rounded-2xl border border-gray-800 relative">
+                    <i class="fas fa-quote-right absolute top-4 right-4 text-3xl text-gray-700"></i>
+                    <div class="flex text-yellow-400 mb-3 text-xs">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">"Dulu sering FOMO beli saham yg naik tinggi. Setelah ikut SahamMastery, saya jadi ngerti kapan entry yang aman berkat teknikalnya."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center font-bold text-primary">A</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Andi S.</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-dark-lighter p-5 rounded-2xl border border-gray-800 relative">
+                    <i class="fas fa-quote-right absolute top-4 right-4 text-3xl text-gray-700"></i>
+                    <div class="flex text-yellow-400 mb-3 text-xs">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">"Fundamental saham yang awalnya saya pikir rumit, dijelasin dengan analogi jualan gorengan. Masuk banget di otak! Portofolio mulai hijau."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center font-bold text-primary">R</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Rina M.</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing & Checkout Form -->
+        <section id="pricing" class="py-10 px-6 bg-dark-lighter/30 border-y border-gray-800 relative">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-blue-600/10 rounded-full blur-[80px] -z-10"></div>
+
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-black mb-2 uppercase">Promo Gila-Gilaan!</h2>
+                <p class="text-gray-400 text-sm mb-4">Investasi sekali untuk ilmu yang bisa dipakai seumur hidup.</p>
+                <div class="mb-2">
+                    <span class="line-through text-gray-500 text-xl mr-2">Rp 100.000.000</span>
+                    <span class="text-5xl font-black text-white">Rp 50 Jt</span>
+                </div>
+                <p class="text-xs text-primary">* Promo khusus tugas</p>
+            </div>
+
+            <!-- Formulir Checkout -->
+            <div class="bg-white rounded-2xl p-5 shadow-lg text-left text-gray-800 relative">
+                <!-- Red Warning Box -->
+                <div class="bg-[#d10000] rounded-xl p-4 mb-6 shadow-[0_0_20px_rgba(209,0,0,0.5)] text-center text-white">
+                    <div class="font-black text-yellow-400 text-sm mb-2 flex items-center justify-center gap-2 uppercase">
+                        ⚠️ HARGA NAIK DRASTIS SETELAH TIMER INI HABIS!
+                    </div>
+                    <div class="text-sm font-bold mb-2">
+                        Dari Rp 50.000.000 &rarr; Rp 100.000.000
+                    </div>
+                    <div class="text-yellow-400 text-xs font-bold">
+                        Slot tinggal 10 orang saja!
+                    </div>
+                </div>
+
+                <!-- Timer Boxes -->
+                <div class="flex justify-center gap-3 mb-8">
+                    <div class="bg-[#1a1a1a] rounded-lg border-2 border-yellow-400 py-3 w-16 md:w-20 flex flex-col items-center justify-center shadow-[0_0_15px_rgba(250,204,21,0.4)]">
+                        <span class="text-yellow-400 text-2xl md:text-3xl font-black drop-shadow-[0_0_10px_rgba(250,204,21,0.8)]" id="timer-hours">02</span>
+                        <span class="text-white text-[9px] font-bold mt-1 tracking-wider">JAM</span>
+                    </div>
+                    <div class="bg-[#1a1a1a] rounded-lg border-2 border-yellow-400 py-3 w-16 md:w-20 flex flex-col items-center justify-center shadow-[0_0_15px_rgba(250,204,21,0.4)]">
+                        <span class="text-yellow-400 text-2xl md:text-3xl font-black drop-shadow-[0_0_10px_rgba(250,204,21,0.8)]" id="timer-minutes">45</span>
+                        <span class="text-white text-[9px] font-bold mt-1 tracking-wider">MENIT</span>
+                    </div>
+                    <div class="bg-[#1a1a1a] rounded-lg border-2 border-yellow-400 py-3 w-16 md:w-20 flex flex-col items-center justify-center shadow-[0_0_15px_rgba(250,204,21,0.4)]">
+                        <span class="text-yellow-400 text-2xl md:text-3xl font-black drop-shadow-[0_0_10px_rgba(250,204,21,0.8)]" id="timer-seconds">30</span>
+                        <span class="text-white text-[9px] font-bold mt-1 tracking-wider">DETIK</span>
+                    </div>
+                </div>
+
+                <!-- Lengkapi Data -->
+                <div class="flex items-center mb-4">
+                    <h3 class="font-bold text-base whitespace-nowrap">Lengkapi Data:</h3>
+                    <div class="w-full h-px bg-gray-300 ml-4"></div>
+                </div>
+
+                <div class="space-y-4 mb-6">
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Nama Lengkap <span class="text-red-500">*</span></label>
+                        <input type="text" placeholder="Contoh: Krisdayanti" class="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary bg-gray-50">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">No. WhatsApp <span class="text-red-500">*</span></label>
+                        <div class="flex">
+                            <div class="flex items-center border border-gray-300 border-r-0 rounded-l-md px-2 bg-gray-100 text-xs font-medium">
+                                🇮🇩 +62 <i class="fas fa-chevron-down ml-1 text-gray-400"></i>
+                            </div>
+                            <input type="tel" placeholder="812345678" class="w-full border border-gray-300 rounded-r-md px-3 py-2 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary bg-gray-50">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Email <span class="text-red-500">*</span></label>
+                        <input type="email" placeholder="Contoh: krisdayanti@gmail.com" class="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary bg-gray-50">
+                    </div>
+                </div>
+
+                <!-- Metode Pembayaran -->
+                <div class="flex items-center mb-4">
+                    <h3 class="font-bold text-base whitespace-nowrap">Metode Pembayaran:</h3>
+                    <div class="w-full h-px bg-gray-300 ml-4"></div>
+                </div>
+
+                <div class="space-y-2 mb-6">
+                    <label class="flex items-center border border-gray-300 rounded-md p-3 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="payment" class="form-radio text-primary w-4 h-4 mr-3" checked>
+                        <i class="fas fa-university text-blue-600 w-8 text-center text-lg"></i>
+                        <span class="text-sm font-medium">Bank Transfer</span>
+                    </label>
+                    <label class="flex items-center border border-gray-300 rounded-md p-3 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="payment" class="form-radio text-primary w-4 h-4 mr-3">
+                        <i class="fas fa-qrcode text-black w-8 text-center text-lg"></i>
+                        <span class="text-sm font-medium">QRIS</span>
+                    </label>
+                    <label class="flex items-center border border-gray-300 rounded-md p-3 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="payment" class="form-radio text-primary w-4 h-4 mr-3">
+                        <span class="text-[#f15a23] font-black text-xs italic w-8 text-center tracking-tighter">BNI</span>
+                        <span class="text-sm font-medium">BNI Virtual Account</span>
+                    </label>
+                    <label class="flex items-center border border-gray-300 rounded-md p-3 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="payment" class="form-radio text-primary w-4 h-4 mr-3">
+                        <span class="text-[#00529c] font-black text-xs italic w-8 text-center tracking-tighter">BRI</span>
+                        <span class="text-sm font-medium">BRI Virtual Account</span>
+                    </label>
+                    <label class="flex items-center border border-gray-300 rounded-md p-3 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="payment" class="form-radio text-primary w-4 h-4 mr-3">
+                        <span class="text-[#f2a122] font-black text-xs italic w-8 text-center tracking-tighter">M</span>
+                        <span class="text-sm font-medium">Bank Mandiri Virtual Account</span>
+                    </label>
+                    <label class="flex items-center border border-gray-300 rounded-md p-3 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="payment" class="form-radio text-primary w-4 h-4 mr-3">
+                        <i class="fas fa-wallet text-[#118ee9] w-8 text-center text-lg"></i>
+                        <span class="text-sm font-medium">Dana</span>
+                    </label>
+                    <label class="flex items-center border border-gray-300 rounded-md p-3 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="payment" class="form-radio text-primary w-4 h-4 mr-3">
+                        <span class="w-8 flex justify-center text-[#4c3494] font-bold text-base"><i class="fas fa-circle-notch"></i></span>
+                        <span class="text-sm font-medium">OVO</span>
+                    </label>
+                    <label class="flex items-center border border-gray-300 rounded-md p-3 cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="payment" class="form-radio text-primary w-4 h-4 mr-3">
+                        <i class="fas fa-shopping-bag text-[#ee4d2d] w-8 text-center text-lg"></i>
+                        <span class="text-sm font-medium">ShopeePay</span>
+                    </label>
+                </div>
+
+                <button type="button" class="w-full bg-primary hover:bg-primary-dark text-white font-black py-4 px-4 rounded-md transition-colors shadow-lg text-lg uppercase tracking-wide">
+                    Bayar Sekarang (Rp 50 Jt)
+                </button>
+                <div class="text-center mt-4">
+                    <i class="fas fa-lock text-gray-400 mr-1"></i> <span class="text-xs text-gray-500 font-semibold">Pembayaran 100% Aman &amp; Terenkripsi</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="py-10 px-6 text-white">
+            <h3 class="text-2xl font-bold text-center mb-8">FAQ</h3>
+            <div class="space-y-3">
+                <div class="bg-dark-lighter border border-gray-800 rounded-xl overflow-hidden faq-item">
+                    <button type="button" class="faq-btn w-full px-5 py-4 text-left flex justify-between items-center focus:outline-none">
+                        <span class="font-semibold text-sm">Pemula banget, apakah bisa ikut?</span>
+                        <i class="fas fa-chevron-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5 text-gray-400 text-sm">
+                        <div class="pb-4">Sangat bisa! Materi didesain step-by-step dari nol besar hingga mahir.</div>
+                    </div>
+                </div>
+                <div class="bg-dark-lighter border border-gray-800 rounded-xl overflow-hidden faq-item">
+                    <button type="button" class="faq-btn w-full px-5 py-4 text-left flex justify-between items-center focus:outline-none">
+                        <span class="font-semibold text-sm">Berapa lama akses materinya?</span>
+                        <i class="fas fa-chevron-down text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5 text-gray-400 text-sm">
+                        <div class="pb-4">Akses seumur hidup (Lifetime), kapanpun Anda mau mengulang materinya bisa.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-dark-lighter border-t border-gray-800 p-8 text-sm">
+            <h4 class="text-white font-bold mb-4 text-center">Tugas 2 - Anggota Kelompok</h4>
+            <div class="text-gray-400 space-y-2 mb-8">
+                <div class="flex justify-between">
+                    <span>1. Arthur Reezan</span>
+                    <span class="text-primary font-semibold">312023002</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>2. Valendrik Dwiputra Wirawan</span>
+                    <span class="text-primary font-semibold">312023013</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>3. Jennese Putra Alamsyah Sukadi</span>
+                    <span class="text-primary font-semibold">312023033</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>4. Samuel Bernnard</span>
+                    <span class="text-primary font-semibold">312023044</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>5. Bens Arthur</span>
+                    <span class="text-primary font-semibold">313023034</span>
+                </div>
+            </div>
+            <div class="text-gray-600 text-center">
+                &copy; 2026 SahamMastery. All rights reserved.
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
